@@ -1,0 +1,14 @@
+{
+  "name": "Content Planner — HARZCORP",
+  "short_name": "Content Planner",
+  "description": "Rencanakan konten media sosial: jadwal, pillar, platform, status, kalender, statistik. Unduh PDF/Word/Excel.",
+  "lang": "id", "start_url": ".", "scope": ".",
+  "display": "standalone", "orientation": "portrait-primary",
+  "background_color": "#f4f4f1", "theme_color": "#16181d",
+  "categories": ["productivity","business","utilities"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
